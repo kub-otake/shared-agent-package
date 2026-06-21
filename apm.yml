@@ -1,0 +1,3 @@
+name: shared-agent-package                       # 必須　：パッケージ識別子
+version: 1.0.0                                   # 必須：パッケージバージョン
+description: Shared skills for spike projects    # 任意　：パッケージ情報
